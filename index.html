@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desi Trails — Tour Package Company</title>
+  <meta name="description" content="Your Ultimate Planner for Dream Holidays and Unforgettable Adventures." />
+  <link rel="icon" href="Desi%20Trails.png" type="image/png">
+  <!-- Anti-flash: apply saved theme before first paint -->
+  <script>(function () { var t = localStorage.getItem("cv-theme") || "light"; document.documentElement.setAttribute("data-theme", t); document.documentElement.style.background = t === "dark" ? "#0A0A0F" : "#FFFFFF"; })()</script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+  <div class="page-transition" id="pageTransition"></div>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-name">Desi <span>Trails</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="contact.html" class="nav-cta">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a>
+    <a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a>
+    <a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a>
+  </div>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="container">
+      <div class="hero-split">
+
+        <!-- Left -->
+        <div>
+          <div class="hero-eyebrow">
+            <i class="fa-solid fa-star"></i>
+            India's Trusted Tour Company
+          </div>
+          <h1 class="hero-h1">
+            Explore the <span class="hl">World</span><br>
+            With<br>
+            <span class="hl">Desi Trails</span>
+          </h1>
+          <p class="hero-tag">
+            Your Ultimate Planner for Dream Holidays and Unforgettable Adventures.
+            From serene beaches to ancient temples — we craft journeys that last a lifetime.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-paper-plane"></i> Plan Your Trip
+            </a>
+            <a href="contact.html" class="btn btn-ghost btn-lg">
+              <i class="fa-solid fa-phone"></i> Contact Us
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hs-num count-up" data-end="500" data-suffix="+">0+</div>
+              <div class="hs-lbl">Happy Travelers</div>
+            </div>
+            <div>
+              <div class="hs-num count-up" data-end="50" data-suffix="+">0+</div>
+              <div class="hs-lbl">Destinations</div>
+            </div>
+            <div>
+              <div class="hs-num count-up" data-end="5" data-suffix="★">0★</div>
+              <div class="hs-lbl">Avg Rating</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right — Float Card (no "Seats Left" box) -->
+        <div class="hero-right">
+          <div class="float-card">
+            <div class="fc-head">
+              <div class="fc-avatar">M</div>
+              <div class="fi">
+                <strong>Moorthy's Trip to Ooty</strong>
+                <span>Just confirmed</span>
+              </div>
+            </div>
+            <div class="fc-img">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Ooty Mountains"
+                loading="lazy" />
+            </div>
+            <div class="fc-foot">
+              <div class="fc-loc">
+                <i class="fa-solid fa-location-dot"></i> Ooty, Tamil Nadu
+              </div>
+              <div class="fc-rating">
+                <i class="fa-solid fa-star"></i> 4.9
+              </div>
+            </div>
+          </div>
+          <!-- Weather chip -->
+          <div class="weather-chip">
+            <div class="wc-icon"><i class="fa-solid fa-sun"></i></div>
+            <div class="wc-temp">22°C</div>
+            <div class="wc-loc">Ooty, TN</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="s-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES PREVIEW ══ -->
+  <section class="sp" id="services" style="background:var(--bg)">
+    <div class="container">
+      <div class="tc">
+        <div class="badge reveal"><i class="fa-solid fa-briefcase"></i> What We Offer</div>
+        <h2 class="h2 reveal">Our <span>Services</span></h2>
+        <p class="sub reveal">From school trips to pilgrimages — we handle everything so you can simply enjoy the
+          journey.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card reveal d1">
+          <div class="svc-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>School Excursions</h3>
+          <p>Safe, fun and educational trips crafted for school students with dedicated supervision and comfortable
+            transport.</p>
+          <a href="services.html" class="svc-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-icon"><i class="fa-solid fa-industry"></i></div>
+          <h3>College Industrial Visits</h3>
+          <p>Organized industrial and educational tours for colleges with fully coordinated schedules and on-time bus
+            services.</p>
+          <a href="services.html" class="svc-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-icon"><i class="fa-solid fa-place-of-worship"></i></div>
+          <h3>Devotional Tours</h3>
+          <p>Peaceful pilgrimages to sacred temples and spiritual destinations across South India, planned with
+            reverence and care.</p>
+          <a href="services.html" class="svc-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="svc-card reveal d4">
+          <div class="svc-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Group &amp; Custom Tours</h3>
+          <p>Fully customizable group packages for families, corporate teams, or friends — designed around your schedule
+            and budget.</p>
+          <a href="services.html" class="svc-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="tc" style="margin-top:40px">
+        <a href="services.html" class="btn btn-outline reveal">
+          <i class="fa-solid fa-grid-2"></i> View All Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ POPULAR TRIPS ══ -->
+  <section class="sp" id="trips" style="background:var(--bg3)">
+    <div class="container">
+      <div class="tc">
+        <div class="badge reveal"><i class="fa-solid fa-map-location-dot"></i> Popular Destinations</div>
+        <h2 class="h2 reveal">Our Most <span>Loved Trips</span></h2>
+        <p class="sub reveal">Handpicked destinations that our travelers keep coming back for.</p>
+      </div>
+      <div class="trips-grid">
+        <div class="trip-card reveal d1">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80" alt="Ooty"
+              loading="lazy" />
+            <span class="t-tag">Popular</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="trip-body">
+            <h3>Ooty &amp; Kodaikanal</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 3 Days</span>
+              <span><i class="fa-solid fa-users"></i> Group</span>
+              <span><i class="fa-solid fa-location-dot"></i> Tamil Nadu</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;2,500 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="trip-card reveal d2">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=700&q=80" alt="Temple"
+              loading="lazy" />
+            <span class="t-tag">Devotional</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="trip-body">
+            <h3>Rameswaram &amp; Madurai</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 2 Days</span>
+              <span><i class="fa-solid fa-users"></i> All Ages</span>
+              <span><i class="fa-solid fa-location-dot"></i> Tamil Nadu</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;1,800 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="trip-card reveal d3">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Beach"
+              loading="lazy" />
+            <span class="t-tag">Beach</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 4.7</span>
+          </div>
+          <div class="trip-body">
+            <h3>Goa &amp; Mangalore</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 5 Days</span>
+              <span><i class="fa-solid fa-users"></i> Friends</span>
+              <span><i class="fa-solid fa-location-dot"></i> Goa</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;6,500 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="trip-card reveal d1">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=700&q=80" alt="Bus Travel"
+              loading="lazy" />
+            <span class="t-tag">School</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <div class="trip-body">
+            <h3>Mysuru Palace &amp; Zoo</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 1 Day</span>
+              <span><i class="fa-solid fa-users"></i> Students</span>
+              <span><i class="fa-solid fa-location-dot"></i> Karnataka</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;900 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="trip-card reveal d2">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&q=80" alt="Kerala"
+              loading="lazy" />
+            <span class="t-tag">Premium</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="trip-body">
+            <h3>Kerala Backwaters</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 4 Days</span>
+              <span><i class="fa-solid fa-users"></i> Family</span>
+              <span><i class="fa-solid fa-location-dot"></i> Kerala</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;8,000 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="trip-card reveal d3">
+          <div class="trip-img-w">
+            <img src="https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?w=700&q=80" alt="Coorg"
+              loading="lazy" />
+            <span class="t-tag">Nature</span>
+            <span class="t-score"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="trip-body">
+            <h3>Coorg &amp; Wayanad</h3>
+            <div class="trip-meta">
+              <span><i class="fa-regular fa-clock"></i> 3 Days</span>
+              <span><i class="fa-solid fa-users"></i> Family</span>
+              <span><i class="fa-solid fa-location-dot"></i> Karnataka</span>
+            </div>
+            <div class="trip-foot">
+              <div class="t-price">&#8377;4,200 <small>/person</small></div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BOOKING FORM ══ -->
+  <section class="sp" id="booking" style="background:var(--bg)">
+    <div class="container">
+      <div class="booking-w">
+        <!-- Info -->
+        <div class="bi reveal-left">
+          <div class="badge"><i class="fa-solid fa-paper-plane"></i> Quick Booking</div>
+          <h2 class="h2 bi-title">Plan Your <span>Trip</span> With Us</h2>
+          <p>Fill in your details and our travel expert will respond within 24 hours with the best package tailored to
+            your needs.</p>
+          <div class="bf-list">
+            <div class="bf-item">
+              <div class="bf-ic"><i class="fa-solid fa-tag"></i></div>
+              <div class="bf-tx">
+                <strong>Best Price Guarantee</strong>
+                <span>No hidden charges, transparent pricing</span>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-ic"><i class="fa-solid fa-bus"></i></div>
+              <div class="bf-tx">
+                <strong>Premium Bus Fleet</strong>
+                <span>Comfortable AC and Non-AC options available</span>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-ic"><i class="fa-solid fa-headset"></i></div>
+              <div class="bf-tx">
+                <strong>24/7 Support</strong>
+                <span>Our team is always here to assist you</span>
+              </div>
+            </div>
+            <div class="bf-item">
+              <div class="bf-ic"><i class="fa-solid fa-sliders"></i></div>
+              <div class="bf-tx">
+                <strong>Custom Packages</strong>
+                <span>Every tour crafted as per your preference</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Form -->
+        <div class="form-card reveal-right">
+          <div class="form-card-h">
+            <i class="fa-solid fa-clipboard-list"></i> Trip Request Form
+          </div>
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="fg">
+                <label for="bookName">Full Name *</label>
+                <input type="text" id="bookName" class="fc-in" placeholder="Your name" required />
+                <div class="ferr"></div>
+              </div>
+              <div class="fg">
+                <label for="bookPhone">Phone Number *</label>
+                <input type="tel" id="bookPhone" class="fc-in" placeholder="+91 XXXXX XXXXX" required />
+                <div class="ferr"></div>
+              </div>
+            </div>
+            <div class="fg">
+              <label for="bookEmail">Email Address *</label>
+              <input type="email" id="bookEmail" class="fc-in" placeholder="you@example.com" required />
+              <div class="ferr"></div>
+            </div>
+            <div class="fg">
+              <label for="bookDest">Destination *</label>
+              <input type="text" id="bookDest" class="fc-in" placeholder="Where do you want to go?" required />
+              <div class="ferr"></div>
+            </div>
+            <div class="form-row">
+              <div class="fg">
+                <label for="bookType">Travel Type *</label>
+                <select id="bookType" class="fc-in" required>
+                  <option value="">Select type...</option>
+                  <option>School Excursion</option>
+                  <option>College Industrial Visit</option>
+                  <option>Devotional Tour</option>
+                  <option>Group Tour</option>
+                  <option>Custom Package</option>
+                  <option>Family Trip</option>
+                </select>
+                <div class="ferr"></div>
+              </div>
+              <div class="fg">
+                <label for="bookDate">Travel Date *</label>
+                <input type="date" id="bookDate" class="fc-in" required />
+                <div class="ferr"></div>
+              </div>
+            </div>
+            <div class="fg">
+              <label for="bookMsg">Message / Special Requests</label>
+              <textarea id="bookMsg" class="fc-in" rows="3"
+                placeholder="Number of people, special needs, etc."></textarea>
+            </div>
+            <button type="submit" class="sub-btn">
+              <i class="fa-solid fa-paper-plane"></i> Plan My Trip
+            </button>
+            <div class="ok-msg" id="bookOk">
+              Your request has been received. We will contact you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TRUSTED BY ══ -->
+  <section class="trusted-by" id="partners">
+    <div class="container">
+      <p class="tb-label">Trusted by Organizations Across Tamil Nadu</p>
+      <div class="tb-logos">
+        <div class="tb-item"><i class="fa-solid fa-graduation-cap"></i> Modern Schools</div>
+        <div class="tb-item"><i class="fa-solid fa-laptop"></i> Twin Tech</div>
+        <div class="tb-item"><i class="fa-solid fa-dumbbell"></i> FitZone Studio</div>
+        <div class="tb-item"><i class="fa-solid fa-place-of-worship"></i> Brothers Trust</div>
+        <div class="tb-item"><i class="fa-solid fa-hotel"></i> Darzi Resorts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="sp" id="testimonials" style="background:var(--bg3)">
+    <div class="container">
+      <div class="tc">
+        <div class="badge reveal"><i class="fa-solid fa-quote-left"></i> Traveler Stories</div>
+        <h2 class="h2 reveal">What Our <span>Clients Say</span></h2>
+        <p class="sub reveal">Real experiences from real travelers — their joy is our greatest reward.</p>
+      </div>
+      <div style="overflow:hidden" class="reveal">
+        <div class="t-track">
+          <div class="t-card">
+            <div class="t-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="t-quote">Absolutely fantastic experience! Desi Trails organized our school trip to Ooty and
+              Kodaikanal seamlessly. Every detail was taken care of — from the comfortable bus to the itinerary. The
+              kids loved it!</p>
+            <div class="t-author">
+              <div class="t-av">P</div>
+              <div class="t-ai">
+                <strong>Priya Krishnaswamy</strong>
+                <span>Principal, Government High School</span>
+              </div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="t-quote">We booked a devotional tour to Rameswaram for our temple group of 45 people. Everything
+              was perfectly organized. The bus was clean, driver was courteous, and the timing was impeccable. Highly
+              recommended!</p>
+            <div class="t-author">
+              <div class="t-av">R</div>
+              <div class="t-ai">
+                <strong>Rajesh Sundaram</strong>
+                <span>Group Organizer, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="t-quote">Our college industrial visit to Chennai was a great success. The team at Desi Trails was
+              responsive, professional and budget-friendly. Will definitely book again for our next trip!</p>
+            <div class="t-author">
+              <div class="t-av">K</div>
+              <div class="t-ai">
+                <strong>Karthik Murugan</strong>
+                <span>Faculty, Government College of Arts</span>
+              </div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="t-quote">Took a family trip to Kerala through Desi Trails. It was a dream holiday — beautiful
+              backwater stays, perfectly coordinated travel, and memories that will last forever. Thank you so much!</p>
+            <div class="t-author">
+              <div class="t-av">M</div>
+              <div class="t-ai">
+                <strong>Meenakshi Iyer</strong>
+                <span>Homemaker, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </div>
+            <p class="t-quote">Best value for money! Our group of 30 friends did a Goa trip. The entire experience was
+              hassle-free. Desi Trails handled all the logistics and we just had to enjoy. Amazing service!</p>
+            <div class="t-author">
+              <div class="t-av">A</div>
+              <div class="t-ai">
+                <strong>Arun Balaji</strong>
+                <span>Software Engineer, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="t-ctrl">
+        <button class="t-btn-c" id="tPrev"><i class="fa-solid fa-arrow-left"></i></button>
+        <div class="t-dots">
+          <div class="t-dot active"></div>
+          <div class="t-dot"></div>
+          <div class="t-dot"></div>
+          <div class="t-dot"></div>
+          <div class="t-dot"></div>
+        </div>
+        <button class="t-btn-c" id="tNext"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA BAND ══ -->
+  <section class="cta-band">
+    <div class="container">
+      <h2 class="reveal">Ready for Your Next <span>Adventure?</span></h2>
+      <p class="reveal">Get in touch with our travel experts today and let us craft the perfect trip for you.</p>
+      <div class="cta-acts reveal">
+        <a href="#booking" class="btn btn-white btn-lg"><i class="fa-solid fa-paper-plane"></i> Plan My Trip</a>
+        <a href="tel:9988776655" class="btn btn-ghost btn-lg"><i class="fa-solid fa-phone"></i> Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="f-grid">
+        <div class="f-brand">
+          <div class="f-logo">
+            <img src="Desi%20Trails.png" alt="Desi Trails Logo" class="logo-img"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="flb" style="display:none;">CV</div>
+            <div class="f-logo-name">Desi <span>Trails</span></div>
+          </div>
+          <p>Your Ultimate Planner for Dream Holidays and Unforgettable Adventures. Trusted by hundreds of families,
+            schools and groups across India.</p>
+          <div class="f-soc">
+
+            <a href="https://wa.me/919988776655" target="_blank" title="WhatsApp"><i
+                class="fa-brands fa-whatsapp"></i></a>
+            <a href="/cdn-cgi/l/email-protection#ee8b968f839e828bae89838f8782c08d8183" title="Email"><i
+                class="fa-solid fa-envelope"></i></a>
+            <a href="tel:9988776655" title="Call"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+            <li><a href="#booking"><i class="fa-solid fa-paper-plane"></i> Book Now</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html"><i class="fa-solid fa-graduation-cap"></i> School Trips</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-industry"></i> Industrial Visits</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-place-of-worship"></i> Devotional Tours</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-users"></i> Group Tours</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-sliders"></i> Custom Packages</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Contact Us</h4>
+          <div class="f-ct-list">
+            <div class="f-ct-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>123 Main Street, City Center, New Delhi, India 110001</span>
+            </div>
+            <div class="f-ct-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>9988776655</span>
+            </div>
+            <div class="f-ct-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                  data-cfemail="8aeff2ebe7fae6efcaede7ebe3e6a4e9e5e7">[email&#160;protected]</a></span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <p>&copy; 2026 <span>Desi Trails</span>. All rights reserved.</p>
+        <p>Made By Selvakumar- Developer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="btt" id="btt" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <script src="script.js"></script>
+</body>
+
+</html>

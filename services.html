@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Desi Trails</title>
+  <meta name="description" content="Explore Desi Trails's complete range of travel services including school trips, devotional tours, group tours and custom packages." />
+  <link rel="icon" href="Desi%20Trails.png" type="image/png">
+  <!-- Anti-flash: apply saved theme before first paint -->
+  <script>(function(){var t=localStorage.getItem("cv-theme")||"light";document.documentElement.setAttribute("data-theme",t);document.documentElement.style.background=t==="dark"?"#0A0A0F":"#FFFFFF";})()</script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<div class="page-transition" id="pageTransition"></div>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-name">Desi <span>Trails</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="contact.html" class="nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a>
+  <a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a>
+  <a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<section class="page-hero">
+  <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&q=80');"></div>
+  <div class="container">
+    <div class="ph-content">
+      <div class="badge"><i class="fa-solid fa-briefcase"></i> Our Services</div>
+      <h1 class="ph-title">What We <span>Offer</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Services</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ALL SERVICES ══ -->
+<section class="sp" id="services" style="background:var(--bg);">
+  <div class="container">
+    <div class="tc">
+      <div class="badge reveal"><i class="fa-solid fa-briefcase"></i> Full Service Range</div>
+      <h2 class="h2 reveal">Every Trip, <span>Perfectly Planned</span></h2>
+      <p class="sub reveal">Whatever kind of journey you're dreaming of, Desi Trails has a service designed just for you.</p>
+    </div>
+    <div class="sfull-grid">
+
+      <!-- 1. School Excursions -->
+      <div class="sf-card reveal d1">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=80" alt="School Trip" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">School</span>
+        </div>
+        <div class="sf-body">
+          <h3>School Excursions</h3>
+          <p>Safe, educational and memorable school trips combining learning with fun. From wildlife sanctuaries to historical landmarks — crafted to enrich students beyond the classroom.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Experienced tour coordinators on every trip</li>
+            <li><i class="fa-solid fa-check"></i> Safe, verified AC and Non-AC buses</li>
+            <li><i class="fa-solid fa-check"></i> Custom itineraries aligned with education goals</li>
+            <li><i class="fa-solid fa-check"></i> Affordable group pricing with school discounts</li>
+            <li><i class="fa-solid fa-check"></i> Emergency protocols and insurance options</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. College Industrial Visits -->
+      <div class="sf-card reveal d2">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=700&q=80" alt="Industrial Visit" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">College</span>
+        </div>
+        <div class="sf-body">
+          <h3>College Industrial Visits</h3>
+          <p>End-to-end logistics for college industrial visits — coordinating transport, schedules, entry passes and accommodation so your faculty can focus entirely on the educational experience.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Coordinated campus pickup and return drop</li>
+            <li><i class="fa-solid fa-check"></i> On-time departure and arrival guaranteed</li>
+            <li><i class="fa-solid fa-check"></i> Large group capacity with multiple bus options</li>
+            <li><i class="fa-solid fa-check"></i> Faculty escort coordination</li>
+            <li><i class="fa-solid fa-check"></i> Flexible scheduling around academic calendar</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+      <!-- 3. Devotional Tours -->
+      <div class="sf-card reveal d3">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=700&q=80" alt="Temple Tour" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">Devotional</span>
+        </div>
+        <div class="sf-body">
+          <h3>Devotional Tours</h3>
+          <p>Soulful journeys to South India's most sacred temples and pilgrimage sites, planned with utmost respect for traditions — comfortable travel paired with a deeply spiritual experience.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Rameswaram, Madurai, Tirupati, Kashi and more</li>
+            <li><i class="fa-solid fa-check"></i> Organized darshan scheduling and queuing support</li>
+            <li><i class="fa-solid fa-check"></i> Vegetarian meal arrangements en route</li>
+            <li><i class="fa-solid fa-check"></i> Comfortable overnight sleeper buses available</li>
+            <li><i class="fa-solid fa-check"></i> Suitable for elderly and senior travelers</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+      <!-- 4. Group Tours -->
+      <div class="sf-card reveal d1">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&q=80" alt="Group Travel" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">Group</span>
+        </div>
+        <div class="sf-body">
+          <h3>Group Tours</h3>
+          <p>Planning a trip with friends, family, colleagues or an association? Our group tours manage transport, accommodation, sightseeing and dining — all tailored to your group's preferences.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Groups of 20 to 200+ people handled seamlessly</li>
+            <li><i class="fa-solid fa-check"></i> Destinations across South India and beyond</li>
+            <li><i class="fa-solid fa-check"></i> Hotel and resort booking assistance</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated group coordinator assigned</li>
+            <li><i class="fa-solid fa-check"></i> Best price guaranteed for large groups</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+      <!-- 5. Custom Packages -->
+      <div class="sf-card reveal d2">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Custom Trip" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">Custom</span>
+        </div>
+        <div class="sf-body">
+          <h3>Custom Packages</h3>
+          <p>Share your destination, dates, group size and budget — our expert planners will create a completely personalized travel package from scratch, built just for you.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Fully bespoke itinerary creation</li>
+            <li><i class="fa-solid fa-check"></i> Choice of AC / Non-AC / Sleeper buses</li>
+            <li><i class="fa-solid fa-check"></i> Hotel and stay arrangements included</li>
+            <li><i class="fa-solid fa-check"></i> Flexible modification up to departure date</li>
+            <li><i class="fa-solid fa-check"></i> One-on-one consultation with travel expert</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+      <!-- 6. Corporate Tours -->
+      <div class="sf-card reveal d3">
+        <div class="sf-img">
+          <img src="https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?w=700&q=80" alt="Corporate Trip" loading="lazy" />
+          <div class="ov"></div>
+          <span class="sf-tag">Corporate</span>
+        </div>
+        <div class="sf-body">
+          <h3>Corporate &amp; Team Tours</h3>
+          <p>Give your team a well-deserved break with professionally organized corporate outings — employee team-building trips, annual day tours, and incentive travel packages.</p>
+          <ul class="sf-feats">
+            <li><i class="fa-solid fa-check"></i> Team outing packages across South India</li>
+            <li><i class="fa-solid fa-check"></i> Resorts, hill stations and beach destinations</li>
+            <li><i class="fa-solid fa-check"></i> Corporate billing and GST invoices provided</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated relationship manager assigned</li>
+            <li><i class="fa-solid fa-check"></i> Flexible pickup from multiple office locations</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Enquire Now
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ══ -->
+<section class="sp" id="process" style="background:var(--bg3);">
+  <div class="container">
+    <div class="tc">
+      <div class="badge reveal"><i class="fa-solid fa-gears"></i> Our Process</div>
+      <h2 class="h2 reveal">How It <span>Works</span></h2>
+      <p class="sub reveal">From enquiry to journey — we make every step smooth and stress-free.</p>
+    </div>
+    <div class="proc-grid reveal">
+      <div class="proc-step">
+        <div class="ps-n">1</div>
+        <div class="ps-ic"><i class="fa-solid fa-phone"></i></div>
+        <h3>Contact Us</h3>
+        <p>Reach out via phone, WhatsApp, email or our booking form with your trip requirements.</p>
+      </div>
+      <div class="proc-step">
+        <div class="ps-n">2</div>
+        <div class="ps-ic"><i class="fa-solid fa-map"></i></div>
+        <h3>Plan Together</h3>
+        <p>Our expert crafts a customized itinerary and package tailored to your needs and budget.</p>
+      </div>
+      <div class="proc-step">
+        <div class="ps-n">3</div>
+        <div class="ps-ic"><i class="fa-solid fa-circle-check"></i></div>
+        <h3>Confirm &amp; Pay</h3>
+        <p>Review your package, confirm the details and make an easy advance payment to lock the dates.</p>
+      </div>
+      <div class="proc-step">
+        <div class="ps-n">4</div>
+        <div class="ps-ic"><i class="fa-solid fa-bus"></i></div>
+        <h3>Travel &amp; Enjoy</h3>
+        <p>Sit back, relax and enjoy your trip while we handle every single piece of logistics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="sp" id="pricing" style="background:var(--bg);">
+  <div class="container">
+    <div class="tc">
+      <div class="badge reveal"><i class="fa-solid fa-tag"></i> Pricing</div>
+      <h2 class="h2 reveal">Simple, <span>Transparent</span> Pricing</h2>
+      <p class="sub reveal">Starting prices per person. Actual quote based on group size, destination and duration.</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="pc-card reveal d1">
+        <div class="pc-ico"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="pc-n">School Trips</div>
+        <div class="pc-desc">Day trips and overnight excursions</div>
+        <div class="pc-amt">₹500</div>
+        <div class="pc-from">/person onwards</div>
+        <ul class="pcf">
+          <li><i class="fa-solid fa-check"></i> Bus transport included</li>
+          <li><i class="fa-solid fa-check"></i> Coordinator support</li>
+          <li><i class="fa-solid fa-check"></i> Basic itinerary planning</li>
+          <li><i class="fa-solid fa-check"></i> Group rates available</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">Get Quote</a>
+      </div>
+
+      <div class="pc-card feat reveal d2">
+        <div class="feat-tag">POPULAR</div>
+        <div class="pc-ico"><i class="fa-solid fa-users"></i></div>
+        <div class="pc-n">Group Tours</div>
+        <div class="pc-desc">All-inclusive group packages</div>
+        <div class="pc-amt">₹1,500</div>
+        <div class="pc-from">/person onwards</div>
+        <ul class="pcf">
+          <li><i class="fa-solid fa-check"></i> Premium bus fleet</li>
+          <li><i class="fa-solid fa-check"></i> Hotel accommodation</li>
+          <li><i class="fa-solid fa-check"></i> Sightseeing included</li>
+          <li><i class="fa-solid fa-check"></i> Dedicated coordinator</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Quote</a>
+      </div>
+
+      <div class="pc-card reveal d3">
+        <div class="pc-ico"><i class="fa-solid fa-place-of-worship"></i></div>
+        <div class="pc-n">Devotional Tours</div>
+        <div class="pc-desc">Pilgrimage packages across South India</div>
+        <div class="pc-amt">₹1,200</div>
+        <div class="pc-from">/person onwards</div>
+        <ul class="pcf">
+          <li><i class="fa-solid fa-check"></i> Darshan scheduling</li>
+          <li><i class="fa-solid fa-check"></i> Vegetarian meals</li>
+          <li><i class="fa-solid fa-check"></i> Sleeper bus options</li>
+          <li><i class="fa-solid fa-check"></i> Senior-friendly packages</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">Get Quote</a>
+      </div>
+
+      <div class="pc-card reveal d4">
+        <div class="pc-ico"><i class="fa-solid fa-sliders"></i></div>
+        <div class="pc-n">Custom Package</div>
+        <div class="pc-desc">Fully personalized itineraries</div>
+        <div class="pc-amt">Custom</div>
+        <div class="pc-from">Quote based on requirements</div>
+        <ul class="pcf">
+          <li><i class="fa-solid fa-check"></i> Any destination, any dates</li>
+          <li><i class="fa-solid fa-check"></i> All logistics managed</li>
+          <li><i class="fa-solid fa-check"></i> 1-on-1 consultation</li>
+          <li><i class="fa-solid fa-check"></i> Flexible modifications</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline btn-sm">Get Quote</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="reveal">Have a Trip in <span>Mind?</span></h2>
+    <p class="reveal">Tell us your destination and group size — we'll handle everything else!</p>
+    <div class="cta-acts reveal">
+      <a href="index.html#booking" class="btn btn-white btn-lg">
+        <i class="fa-solid fa-paper-plane"></i> Plan My Trip
+      </a>
+      <a href="contact.html" class="btn btn-ghost btn-lg">
+        <i class="fa-solid fa-phone"></i> Call Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-brand">
+        <div class="f-logo">
+          <img src="Desi%20Trails.png" alt="Desi Trails Logo" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="flb" style="display:none;">CV</div>
+          <div class="f-logo-name">Desi <span>Trails</span></div>
+        </div>
+        <p>Your Ultimate Planner for Dream Holidays and Unforgettable Adventures. Trusted by hundreds of families, schools and groups across India.</p>
+        <div class="f-soc">
+          
+          <a href="https://wa.me/919988776655" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:example@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:9988776655" title="Call"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+          <li><a href="index.html#booking"><i class="fa-solid fa-paper-plane"></i> Book Now</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html"><i class="fa-solid fa-graduation-cap"></i> School Trips</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-industry"></i> Industrial Visits</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-place-of-worship"></i> Devotional Tours</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-users"></i> Group Tours</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-sliders"></i> Custom Packages</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Contact Us</h4>
+        <div class="f-ct-list">
+          <div class="f-ct-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>123 Main Street, City Center, New Delhi, India 110001</span>
+          </div>
+          <div class="f-ct-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>9988776655</span>
+          </div>
+          <div class="f-ct-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>example@gmail.com</span>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <p>&copy; 2026 <span>Desi Trails</span>. All rights reserved.</p>
+      <p>Made By Selvakumar — Developer</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" title="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Desi Trails</title>
+  <meta name="description" content="Contact Desi Trails — your trusted tour package company in India. Call, email, or WhatsApp us today." />
+  <link rel="icon" href="Desi%20Trails.png" type="image/png">
+  <!-- Anti-flash: apply saved theme before first paint -->
+  <script>(function(){var t=localStorage.getItem("cv-theme")||"light";document.documentElement.setAttribute("data-theme",t);document.documentElement.style.background=t==="dark"?"#0A0A0F":"#FFFFFF";})()</script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    /* FAQ two-column layout on contact page */
+    .faq-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .faq-split { grid-template-columns: 1fr; gap: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-transition" id="pageTransition"></div>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-name">Desi <span>Trails</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="contact.html" class="nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a>
+  <a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a>
+  <a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<section class="page-hero">
+  <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1600&q=80');"></div>
+  <div class="container">
+    <div class="ph-content">
+      <div class="badge"><i class="fa-solid fa-phone"></i> Get In Touch</div>
+      <h1 class="ph-title">Contact <span>Us</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Contact</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT MAIN ══ -->
+<section class="sp" id="contact" style="background:var(--bg);">
+  <div class="container">
+    <div class="ct-grid">
+
+      <!-- Left: Info -->
+      <div class="ct-info reveal-left">
+        <div class="badge"><i class="fa-solid fa-location-dot"></i> Find Us</div>
+        <h2 class="h2" style="text-align:left;">We'd Love to <span>Hear From You</span></h2>
+        <p>Whether you're planning a school trip, a family trails, a devotional tour, or need a custom package — our friendly team is here to help. Reach out and let's start planning your next adventure!</p>
+
+        <!-- Quick Contact Buttons -->
+        <div class="qk-btns">
+          <a href="https://wa.me/919988776655" target="_blank" class="qk-btn wa">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+          </a>
+          <a href="tel:9988776655" class="qk-btn ph">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </a>
+          <a href="mailto:example@gmail.com" class="qk-btn em">
+            <i class="fa-solid fa-envelope"></i> Email Us
+          </a>
+        </div>
+
+        <!-- Contact Detail Cards -->
+        <div class="cc-cards">
+          <div class="cc-card">
+            <div class="cc-ic"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="cc-tx">
+              <strong>Our Address</strong>
+              <span>123 Main Street, City Center,</span>
+              <span>New Delhi, India 110001</span>
+            </div>
+          </div>
+          <div class="cc-card">
+            <div class="cc-ic"><i class="fa-solid fa-phone"></i></div>
+            <div class="cc-tx">
+              <strong>Phone Numbers</strong>
+              <a href="tel:9988776655">9988776655</a>
+              <a href="tel:9988776655">9988776655</a>
+            </div>
+          </div>
+          <div class="cc-card">
+            <div class="cc-ic"><i class="fa-solid fa-envelope"></i></div>
+            <div class="cc-tx">
+              <strong>Email Address</strong>
+              <a href="mailto:example@gmail.com">example@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="cc-card">
+            <div class="cc-ic"><i class="fa-solid fa-clock"></i></div>
+            <div class="cc-tx">
+              <strong>Working Hours</strong>
+              <span>Monday – Saturday: 9:00 AM – 7:00 PM</span>
+              <span>Sunday: 10:00 AM – 4:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Row -->
+        <div class="soc-row">
+          
+          <a href="https://wa.me/919988776655" target="_blank" class="soc-a" title="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="mailto:example@gmail.com" class="soc-a" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="tel:9988776655" class="soc-a" title="Call">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="form-card reveal-right">
+        <div class="form-card-h">
+          <i class="fa-solid fa-paper-plane"></i> Send Us a Message
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="fg">
+            <label for="cName">Full Name *</label>
+            <input type="text" id="cName" class="fc-in" placeholder="Your full name" required />
+            <div class="ferr"></div>
+          </div>
+          <div class="fg">
+            <label for="cEmail">Email Address *</label>
+            <input type="email" id="cEmail" class="fc-in" placeholder="you@example.com" required />
+            <div class="ferr"></div>
+          </div>
+          <div class="fg">
+            <label for="cPhone">Phone Number</label>
+            <input type="tel" id="cPhone" class="fc-in" placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="fg">
+            <label for="cSubject">Subject</label>
+            <select id="cSubject" class="fc-in">
+              <option value="">Select a topic…</option>
+              <option>School Excursion Enquiry</option>
+              <option>College Industrial Visit</option>
+              <option>Devotional Tour Booking</option>
+              <option>Group Tour Enquiry</option>
+              <option>Custom Package Request</option>
+              <option>General Query</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label for="cMsg">Your Message *</label>
+            <textarea id="cMsg" class="fc-in" rows="5"
+              placeholder="Tell us about your trip — destination, group size, dates, and any special requirements…" required></textarea>
+            <div class="ferr"></div>
+          </div>
+          <button type="submit" class="sub-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <div class="ok-msg" id="ctOk">
+            <i class="fa-solid fa-circle-check"></i> Message sent! We'll respond within 24 hours. You can also reach us at 9988776655.
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Google Maps Embed -->
+    <div class="map-w reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112061.09262729983!2d77.10898863653139!3d28.646677259922754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Desi Trails Location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ SECTION ══ -->
+<section class="sp" id="faq" style="background:var(--bg3);">
+  <div class="container">
+    <div class="faq-split">
+
+      <!-- Left: Intro -->
+      <div class="reveal-left">
+        <div class="badge"><i class="fa-solid fa-circle-question"></i> FAQ</div>
+        <h2 class="h2" style="text-align:left;">Frequently Asked <span>Questions</span></h2>
+        <p class="sub-left">Can't find your answer here? Call us directly at <strong style="color:var(--primary);">9988776655</strong> — we're happy to help!</p>
+        <a href="tel:9988776655" class="btn btn-primary">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+      </div>
+
+      <!-- Right: Accordion -->
+      <div class="faq-list reveal-right">
+        <div class="faq-item">
+          <div class="faq-q">
+            How do I book a trip with Desi Trails?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">Simply fill out our booking form on the Home page, or call / WhatsApp us directly. Our team will respond within 24 hours with a customized quote.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            What is the minimum group size for a tour?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">We cater to groups of all sizes — from small family outings to large school batches of 200+. Pricing is always based on total group size.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            Do you provide AC buses?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">Yes! We offer a full range of bus options — AC, Non-AC, Seater, and Sleeper buses — depending on your route, group size and budget preferences.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            Are meals included in the packages?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">Meal inclusions depend on the package. Devotional tours typically include vegetarian meals. For other tours, we can arrange meal packages on request.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            How far in advance should I book?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">We recommend booking at least 7–10 days in advance for best availability. For peak season trips or large groups, 2–4 weeks ahead is ideal.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">
+            Do you offer cancellation or refunds?
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-a">Yes, we have a flexible cancellation policy. Contact us at least 5 days before departure for partial refunds. Full details are shared at the time of booking.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="reveal">Still Have <span>Questions?</span></h2>
+    <p class="reveal">Our travel experts are ready to help. Just pick up the phone!</p>
+    <div class="cta-acts reveal">
+      <a href="tel:9988776655" class="btn btn-white btn-lg">
+        <i class="fa-solid fa-phone"></i> 9988776655
+      </a>
+      <a href="https://wa.me/919988776655" target="_blank" class="btn btn-ghost btn-lg">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-brand">
+        <div class="f-logo">
+          <img src="Desi%20Trails.png" alt="Desi Trails Logo" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="flb" style="display:none;">CV</div>
+          <div class="f-logo-name">Desi <span>Trails</span></div>
+        </div>
+        <p>Your Ultimate Planner for Dream Holidays and Unforgettable Adventures. Trusted by hundreds of families, schools and groups across India.</p>
+        <div class="f-soc">
+          
+          <a href="https://wa.me/919988776655" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:example@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:9988776655" title="Call"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-briefcase"></i> Services</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+          <li><a href="index.html#booking"><i class="fa-solid fa-paper-plane"></i> Book Now</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html"><i class="fa-solid fa-graduation-cap"></i> School Trips</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-industry"></i> Industrial Visits</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-place-of-worship"></i> Devotional Tours</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-users"></i> Group Tours</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-sliders"></i> Custom Packages</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Contact Us</h4>
+        <div class="f-ct-list">
+          <div class="f-ct-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>123 Main Street, City Center, New Delhi, India 110001</span>
+          </div>
+          <div class="f-ct-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>9988776655</span>
+          </div>
+          <div class="f-ct-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>example@gmail.com</span>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <p>&copy; 2026 <span>Desi Trails</span>. All rights reserved.</p>
+      <p>Made By Selvakumar — Developer</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" title="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
