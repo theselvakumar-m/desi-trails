@@ -1,4 +1,4 @@
-# Desi Trails
+# Desi Trails – Responsive Travel Agency UI
 
 Your Ultimate Planner for Dream Holidays and Unforgettable Adventures.
 
